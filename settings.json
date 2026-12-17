@@ -1,0 +1,11 @@
+{
+  "wolvenkit_cli": "C:\\Users\\vomat\\Downloads\\v-exporter\\v-exporter-main\\tools\\WolvenKit.Console-10.0.0-beta.1\\WolvenKit.CLI.exe",
+  "blender": "c:\\program files (x86)\\steam\\steamapps\\common\\Blender\\blender.exe",
+  "game_root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Cyberpunk 2077",
+  "npv_root": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Cyberpunk 2077\\bin\\x64\\plugins\\cyber_engine_tweaks\\mods\\AppearanceCreatorMod\\NPV",
+  "output_root": "C:\\Users\\vomat\\Downloads\\v-exporter\\v-exporter-main\\exports",
+  "render_proofs": true,
+  "entity_overrides": {
+    "Mikazaki": "C:\\Users\\vomat\\Downloads\\v-exporter\\v-exporter-main\\work\\Mikazaki\\source\\raw\\base\\acm_npv\\mikazaki_9256d3b8\\ent\\acm_mikazaki_pm.ent.json"
+  }
+}
