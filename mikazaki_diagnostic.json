@@ -1,0 +1,2066 @@
+{
+  "root": "C:\\Users\\vomat\\Downloads\\v-exporter\\v-exporter-main\\work\\Mikazaki\\source\\raw",
+  "file_count": 3060,
+  "json_count": 1419,
+  "depot_reference_count": 1229,
+  "resolved_reference_count": 973,
+  "missing_references": [
+    {
+      "reference": "archive_xl/characters/common/hair/textures/hair_profiles/hh_033_wa__player_cap.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/ex1ks_sassy_hair_ccxl/materials/sassyhair_wa_cap.mi.json",
+        "ex1ks_sassy_hair_ccxl/materials/sassyhair_wa_cap.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/acm_npv/mikazaki_9256d3b8/archive_xl/characters/common/eyes/hel_pwa.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/head/player_base_heads/player_female_average/h0_000_pwa_c__basehead/he_000_pwa_c__basehead.Material.json",
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/head/player_base_heads/player_female_average/h0_000_pwa_c__basehead/he_000_pwa_c__basehead.Material.orig.json",
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/head/player_base_heads/player_female_average/h0_000_pwa_c__basehead/he_000_pwa_c__basehead.mesh.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/base_entities/man_base/man_base.rig",
+      "referenced_by": [
+        "base/characters/base_entities/woman_base/woman_base.rig.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/01_ca_pale_00_warm_ivory.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_01_ca_pale_00_warm_ivory.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_01_ca_pale_00_warm_ivory.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/02_ca_limestone_00_beige.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_02_ca_limestone_00_beige.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_02_ca_limestone_00_beige.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/03_ca_senna_00_amber.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_03_ca_senna_00_amber.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_03_ca_senna_00_amber.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/03_ca_senna_01_honey.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_03_ca_senna_01_honey.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_03_ca_senna_01_honey.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/03_ca_senna_02_band.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_03_ca_senna_02_band.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_03_ca_senna_02_band.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/04_ca_almond_00_umber.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_04_ca_almond_00_umber.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_04_ca_almond_00_umber.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/default_arm_01_ca_pale.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_01_ca_pale.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_01_ca_pale.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/default_arm_01_ca_pale_00_warm_ivory.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_01_ca_pale_00_warm_ivory.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_01_ca_pale_00_warm_ivory.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/default_arm_02_ca_limestone.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_02_ca_limestone.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_02_ca_limestone.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/default_arm_02_ca_limestone_00_beige.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_02_ca_limestone_00_beige.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_02_ca_limestone_00_beige.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/default_arm_03_ca_senna_00_amber.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_00_amber.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_00_amber.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/default_arm_03_ca_senna_01_honey.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_01_honey.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_01_honey.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/default_arm_03_ca_senna_02_band.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_02_band.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_02_band.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/default_arm_04_ca_almond_00_umber.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_04_ca_almond_00_umber.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_04_ca_almond_00_umber.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_01_ca_pale_00_warm_ivory.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_01_ca_pale_00_warm_ivory.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_01_ca_pale_00_warm_ivory.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_02_ca_limestone_00_beige.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_02_ca_limestone_00_beige.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_02_ca_limestone_00_beige.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_03_ca_senna.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_03_ca_senna_00_amber.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_00_amber.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_00_amber.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_03_ca_senna_01_honey.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_01_honey.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_01_honey.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_03_ca_senna_02_band.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_02_band.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_02_band.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_04_ca_almond.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_04_ca_almond.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_04_ca_almond.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_04_ca_almond_00_umber.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_04_ca_almond_00_umber.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_04_ca_almond_00_umber.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_05_bl_espresso.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_05_bl_espresso.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_05_bl_espresso.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_06_bl_dark.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_06_bl_dark.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_06_bl_dark.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_01_ca_pale.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_01_ca_pale.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_01_ca_pale.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_02_ca_limestone.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_02_ca_limestone.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_02_ca_limestone.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_03_ca_senna.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_03_ca_senna.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_03_ca_senna.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_04_ca_almond.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_04_ca_almond.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_04_ca_almond.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_05_bl_espresso.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_05_bl_espresso.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_05_bl_espresso.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_06_bl_dark.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_06_bl_dark.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_06_bl_dark.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/head__parameters/default_head_01_ca_pale.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/head__parameters/female_head__parameters/default_female_head_01_ca_pale.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/head__parameters/female_head__parameters/default_female_head_01_ca_pale.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/common/skin/character_mat_instance/__parameters/head__parameters/default_head_02_ca_limestone.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/head__parameters/female_head__parameters/default_female_head_02_ca_limestone.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/head__parameters/female_head__parameters/default_female_head_02_ca_limestone.mi.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/characters/entities/player/deformations_rigs_wa/player_woman_base_deformations.rig",
+      "referenced_by": [
+        "base/characters/entities/player/deformations_rigs_wa/player_woman_base_deformations.ent.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/eyes/textures/eye_20.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/head/player_base_heads/player_female_average/h0_000_pwa_c__basehead/he_000_pwa_c__basehead.Material.json",
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/head/player_base_heads/player_female_average/h0_000_pwa_c__basehead/he_000_pwa_c__basehead.Material.orig.json",
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/head/player_base_heads/player_female_average/h0_000_pwa_c__basehead/he_000_pwa_c__basehead.mesh.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/ezio/hghl/hghltext/harness.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/ezio/xrxcombpunk/dress/xrxcombpunk_t1_w_angel.mesh.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/ezio/hghl/hghltext/hleather_n01.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/ezio/xrxcombpunk/dress/xrxcombpunk_t1_w_angel.mesh.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/surfaces/materials/fabric/denim/denim_clean_01_30_d.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/surfaces/materials/fabric/denim/denim_clean_01_30.mltemplate.json",
+        "base/surfaces/materials/fabric/denim/denim_clean_01_30.mltemplate.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/surfaces/materials/fabric/denim/denim_clean_01_30_n.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/surfaces/materials/fabric/denim/denim_clean_01_30.mltemplate.json",
+        "base/surfaces/materials/fabric/denim/denim_clean_01_30.mltemplate.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/surfaces/materials/fabric/denim/denim_clean_01_30_r.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/surfaces/materials/fabric/denim/denim_clean_01_30.mltemplate.json",
+        "base/surfaces/materials/fabric/denim/denim_clean_01_30.mltemplate.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/surfaces/materials/fabric/leather/leather_rough_01_30_d.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/surfaces/materials/fabric/leather/leather_rough_01_30.mltemplate.json",
+        "base/surfaces/materials/fabric/leather/leather_rough_01_30.mltemplate.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/surfaces/materials/fabric/leather/leather_rough_01_30_n.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/surfaces/materials/fabric/leather/leather_rough_01_30.mltemplate.json",
+        "base/surfaces/materials/fabric/leather/leather_rough_01_30.mltemplate.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/surfaces/materials/fabric/leather/leather_rough_01_30_r.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/surfaces/materials/fabric/leather/leather_rough_01_30.mltemplate.json",
+        "base/surfaces/materials/fabric/leather/leather_rough_01_30.mltemplate.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/surfaces/materials/fabric/plastic_tarp/plastic_tarp_01_200_d.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/surfaces/materials/fabric/plastic_tarp/plastic_tarp_01_200.mltemplate.json",
+        "base/surfaces/materials/fabric/plastic_tarp/plastic_tarp_01_200.mltemplate.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/surfaces/materials/fabric/plastic_tarp/plastic_tarp_01_200_n.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/surfaces/materials/fabric/plastic_tarp/plastic_tarp_01_200.mltemplate.json",
+        "base/surfaces/materials/fabric/plastic_tarp/plastic_tarp_01_200.mltemplate.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/surfaces/materials/fabric/plastic_tarp/plastic_tarp_01_200_r.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/surfaces/materials/fabric/plastic_tarp/plastic_tarp_01_200.mltemplate.json",
+        "base/surfaces/materials/fabric/plastic_tarp/plastic_tarp_01_200.mltemplate.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/surfaces/materials/metal/steel_dented/steel_dented_01_100_n.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/surfaces/materials/metal/steel_dented/steel_dented_01_100.mltemplate.json",
+        "base/surfaces/materials/metal/steel_dented/steel_dented_01_100.mltemplate.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/surfaces/materials/paint/paint_thick/paint_thick_01_300_n.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/surfaces/materials/paint/paint_thick/paint_thick_chequer_01_300.mltemplate.json",
+        "base/surfaces/materials/paint/paint_thick/paint_thick_chequer_01_300.mltemplate.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/surfaces/materials/paint/paint_thick/paint_thick_chequer_01_300_d.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/surfaces/materials/paint/paint_thick/paint_thick_chequer_01_300.mltemplate.json",
+        "base/surfaces/materials/paint/paint_thick/paint_thick_chequer_01_300.mltemplate.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/surfaces/materials/paint/paint_thick/paint_thick_chequer_01_300_r.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/surfaces/materials/paint/paint_thick/paint_thick_chequer_01_300.mltemplate.json",
+        "base/surfaces/materials/paint/paint_thick/paint_thick_chequer_01_300.mltemplate.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/surfaces/materials/plastic/polythene_sheet/polythene_sheet_moisture_01_200_n.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/surfaces/materials/plastic/polythene_sheet/polythene_sheet_moisture_01_200.mltemplate.json",
+        "base/surfaces/materials/plastic/polythene_sheet/polythene_sheet_moisture_01_200.mltemplate.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "base/surfaces/materials/plastic/polythene_sheet/polythene_sheet_moisture_01_200_r.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/surfaces/materials/plastic/polythene_sheet/polythene_sheet_moisture_01_200.mltemplate.json",
+        "base/surfaces/materials/plastic/polythene_sheet/polythene_sheet_moisture_01_200.mltemplate.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/goldblack/base/characters/common/base_bodies/woman_average/cyberware/dolls/lc/textures/mlmask_dolls_goldblack_lc.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/haute_outfit/textures/mlsetup/top/goldblack.mlsetup.json",
+        "base/haute_outfit/textures/mlsetup/top/goldblack.mlsetup.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/hleather/base/nd_base/colors/nd_meluminary_tight_pants_smoothleather.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/ezio/hghl/hghltext/hleather.mlmask.json",
+        "base/ezio/hghl/hghltext/hleather.mlmask.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "dusty/clothes/mai_shiranui/textures/mai_loincloth_n.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/dusty/clothes/serenaoutfit/mesh/5_serena_boots.mesh.json"
+      ],
+      "status": "missing"
+    },
+    {
+      "reference": "dusty/clothes/mai_shiranui/textures/mai_loincloth_r.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/dusty/clothes/serenaoutfit/mesh/5_serena_boots.mesh.json"
+      ],
+      "status": "missing"
+    }
+  ],
+  "ambiguous_references": [
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/_master__long/base/characters/common/hair/textures/hair_profiles/_master__long.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/hair/textures/hair_profiles/_master__long.mi.json",
+        "base/characters/common/hair/textures/hair_profiles/_master__long.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/_master__short/veegee_goth_full_outfit_pt2/textures/feather/_master__short.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/veegee_goth_full_outfit_pt2/textures/feather/_master__short.mi.json",
+        "veegee_goth_full_outfit_pt2/textures/feather/_master__short.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/_netrunning_suit/manavortex/torso/netrunning_suit/textures/_netrunning_suit.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/manavortex/torso/netrunning_suit/textures/_netrunning_suit.mi.json",
+        "manavortex/torso/netrunning_suit/textures/_netrunning_suit.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/a0_001__personal_link_1/base/characters/cyberware/player/a0_001__personal_link/textures/a0_001__personal_link_1.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/cyberware/player/a0_001__personal_link/textures/a0_001__personal_link_1.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/arasaka_logo_black_eye_multilayer/base/characters/common/eyes/arasaka_logo_black_eye_multilayer.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/arasaka_logo_black_eye_multilayer.mi.json",
+        "base/characters/common/eyes/arasaka_logo_black_eye_multilayer.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/arasaka_logo_eye_multilayer/base/characters/common/eyes/arasaka_logo_eye_multilayer.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/arasaka_logo_eye_multilayer.mi.json",
+        "base/characters/common/eyes/arasaka_logo_eye_multilayer.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/carbon_white_gold/manavortex/torso/netrunning_suit/textures/carbon/carbon_white_gold.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/manavortex/torso/netrunning_suit/textures/carbon/carbon_white_gold.mlsetup.json",
+        "manavortex/torso/netrunning_suit/textures/carbon/carbon_white_gold.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_body_01_ca_pale_00_warm_ivory/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_01_ca_pale_00_warm_ivory.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_01_ca_pale_00_warm_ivory.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_01_ca_pale_00_warm_ivory.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_body_02_ca_limestone_00_beige/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_02_ca_limestone_00_beige.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_02_ca_limestone_00_beige.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_02_ca_limestone_00_beige.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_body_03_ca_senna_00_amber/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_03_ca_senna_00_amber.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_03_ca_senna_00_amber.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_03_ca_senna_00_amber.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_body_03_ca_senna_01_honey/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_03_ca_senna_01_honey.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_03_ca_senna_01_honey.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_03_ca_senna_01_honey.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_body_03_ca_senna_02_band/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_03_ca_senna_02_band.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_03_ca_senna_02_band.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_03_ca_senna_02_band.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_body_04_ca_almond_00_umber/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_04_ca_almond_00_umber.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_04_ca_almond_00_umber.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/default_body_04_ca_almond_00_umber.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_female_arm_01_ca_pale/base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_01_ca_pale.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_01_ca_pale.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_01_ca_pale.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_female_arm_02_ca_limestone/base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_02_ca_limestone.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_02_ca_limestone.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/arms__parameters/female_arms__parameters/default_female_arm_02_ca_limestone.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_female_body_01_ca_pale/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_01_ca_pale.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_01_ca_pale.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_01_ca_pale.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_female_body_01_ca_pale_00_warm_ivory/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_01_ca_pale_00_warm_ivory.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_01_ca_pale_00_warm_ivory.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_01_ca_pale_00_warm_ivory.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_female_body_02_ca_limestone/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_02_ca_limestone.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_02_ca_limestone.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_02_ca_limestone.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_female_body_02_ca_limestone_00_beige/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_02_ca_limestone_00_beige.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_02_ca_limestone_00_beige.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_02_ca_limestone_00_beige.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_female_body_03_ca_senna/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_03_ca_senna.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_03_ca_senna.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_03_ca_senna.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_female_body_03_ca_senna_00_amber/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_03_ca_senna_00_amber.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_03_ca_senna_00_amber.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_03_ca_senna_00_amber.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_female_body_03_ca_senna_01_honey/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_03_ca_senna_01_honey.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_03_ca_senna_01_honey.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_03_ca_senna_01_honey.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_female_body_03_ca_senna_02_band/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_03_ca_senna_02_band.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_03_ca_senna_02_band.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_03_ca_senna_02_band.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_female_body_04_ca_almond/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_04_ca_almond.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_04_ca_almond.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_04_ca_almond.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_female_body_04_ca_almond_00_umber/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_04_ca_almond_00_umber.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_04_ca_almond_00_umber.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_04_ca_almond_00_umber.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_female_body_05_bl_espresso/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_05_bl_espresso.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_05_bl_espresso.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_05_bl_espresso.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_female_body_06_bl_dark/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_06_bl_dark.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_06_bl_dark.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/body__parameters/female_body__parameters/default_female_body_06_bl_dark.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_female_head_01_ca_pale/base/characters/common/skin/character_mat_instance/__parameters/head__parameters/female_head__parameters/default_female_head_01_ca_pale.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/head__parameters/female_head__parameters/default_female_head_01_ca_pale.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/head__parameters/female_head__parameters/default_female_head_01_ca_pale.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/default_female_head_02_ca_limestone/base/characters/common/skin/character_mat_instance/__parameters/head__parameters/female_head__parameters/default_female_head_02_ca_limestone.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/__parameters/head__parameters/female_head__parameters/default_female_head_02_ca_limestone.mi.json",
+        "base/characters/common/skin/character_mat_instance/__parameters/head__parameters/female_head__parameters/default_female_head_02_ca_limestone.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_01/sedth/eyes/textures/eye_01.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_01.mi.json",
+        "base/eyes/textures/eye_01.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_02/sedth/eyes/textures/eye_02.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_02.mi.json",
+        "base/eyes/textures/eye_02.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_03/sedth/eyes/textures/eye_03.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_03.mi.json",
+        "base/eyes/textures/eye_03.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_04/sedth/eyes/textures/eye_04.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_04.mi.json",
+        "base/eyes/textures/eye_04.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_05/sedth/eyes/textures/eye_05.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_05.mi.json",
+        "base/eyes/textures/eye_05.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_06/sedth/eyes/textures/eye_06.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_06.mi.json",
+        "base/eyes/textures/eye_06.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_07/sedth/eyes/textures/eye_07.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_07.mi.json",
+        "base/eyes/textures/eye_07.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_08/sedth/eyes/textures/eye_08.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_08.mi.json",
+        "base/eyes/textures/eye_08.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_09/sedth/eyes/textures/eye_09.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_09.mi.json",
+        "base/eyes/textures/eye_09.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_10/sedth/eyes/textures/eye_10.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_10.mi.json",
+        "base/eyes/textures/eye_10.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_11/sedth/eyes/textures/eye_11.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_11.mi.json",
+        "base/eyes/textures/eye_11.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_12/sedth/eyes/textures/eye_12.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_12.mi.json",
+        "base/eyes/textures/eye_12.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_13/sedth/eyes/textures/eye_13.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_13.mi.json",
+        "base/eyes/textures/eye_13.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_14/sedth/eyes/textures/eye_14.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_14.mi.json",
+        "base/eyes/textures/eye_14.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_15/sedth/eyes/textures/eye_15.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_15.mi.json",
+        "base/eyes/textures/eye_15.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_16/sedth/eyes/textures/eye_16.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_16.mi.json",
+        "base/eyes/textures/eye_16.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_17/sedth/eyes/textures/eye_17.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_17.mi.json",
+        "base/eyes/textures/eye_17.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_18/sedth/eyes/textures/eye_18.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_18.mi.json",
+        "base/eyes/textures/eye_18.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_19/sedth/eyes/textures/eye_19.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_19.mi.json",
+        "base/eyes/textures/eye_19.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_21/sedth/eyes/textures/eye_21.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_21.mi.json",
+        "base/eyes/textures/eye_21.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_22/sedth/eyes/textures/eye_22.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_22.mi.json",
+        "base/eyes/textures/eye_22.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_23/sedth/eyes/textures/eye_23.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_23.mi.json",
+        "base/eyes/textures/eye_23.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_24/sedth/eyes/textures/eye_24.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_24.mi.json",
+        "base/eyes/textures/eye_24.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_25/sedth/eyes/textures/eye_25.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_25.mi.json",
+        "base/eyes/textures/eye_25.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_26/sedth/eyes/textures/eye_26.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_26.mi.json",
+        "base/eyes/textures/eye_26.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_27/sedth/eyes/textures/eye_27.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_27.mi.json",
+        "base/eyes/textures/eye_27.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_28/sedth/eyes/textures/eye_28.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_28.mi.json",
+        "base/eyes/textures/eye_28.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_29/sedth/eyes/textures/eye_29.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_29.mi.json",
+        "base/eyes/textures/eye_29.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_30/sedth/eyes/textures/eye_30.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_30.mi.json",
+        "base/eyes/textures/eye_30.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_31/sedth/eyes/textures/eye_31.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_31.mi.json",
+        "base/eyes/textures/eye_31.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_32/sedth/eyes/textures/eye_32.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_32.mi.json",
+        "base/eyes/textures/eye_32.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_33/sedth/eyes/textures/eye_33.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_33.mi.json",
+        "base/eyes/textures/eye_33.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_34/sedth/eyes/textures/eye_34.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_34.mi.json",
+        "base/eyes/textures/eye_34.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_35/sedth/eyes/textures/eye_35.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_35.mi.json",
+        "base/eyes/textures/eye_35.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_36/sedth/eyes/textures/eye_36.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_36.mi.json",
+        "base/eyes/textures/eye_36.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_37/sedth/eyes/textures/eye_37.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_37.mi.json",
+        "base/eyes/textures/eye_37.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eye_38/sedth/eyes/textures/eye_38.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_38.mi.json",
+        "base/eyes/textures/eye_38.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyebrows_grad__blonde_platinum/base/characters/common/character_customisation_items/eyebrows/grad/eyebrows_grad__blonde_platinum.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyebrows/grad/eyebrows_grad__blonde_platinum.mi.json",
+        "base/characters/common/character_customisation_items/eyebrows/grad/eyebrows_grad__blonde_platinum.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyebrows_grad__cold_white/base/characters/common/character_customisation_items/eyebrows/grad/eyebrows_grad__cold_white.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyebrows/grad/eyebrows_grad__cold_white.mi.json",
+        "base/characters/common/character_customisation_items/eyebrows/grad/eyebrows_grad__cold_white.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyebrows_grad__default/base/characters/common/character_customisation_items/eyebrows/grad/eyebrows_grad__default.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyebrows/grad/eyebrows_grad__default.mi.json",
+        "base/characters/common/character_customisation_items/eyebrows/grad/eyebrows_grad__default.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes__default/base/characters/common/character_customisation_items/eyelashes/source/eyelashes__default.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/source/eyelashes__default.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/source/eyelashes__default.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___black_carbon/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___black_carbon.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___black_carbon.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___black_carbon.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___black_salt_n_pepper/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___black_salt_n_pepper.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___black_salt_n_pepper.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___black_salt_n_pepper.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___blonde_dishwater/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___blonde_dishwater.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___blonde_dishwater.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___blonde_dishwater.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___blonde_golden/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___blonde_golden.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___blonde_golden.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___blonde_golden.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___blonde_platinum/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___blonde_platinum.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___blonde_platinum.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___blonde_platinum.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___blue_red_ombre/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___blue_red_ombre.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___blue_red_ombre.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___blue_red_ombre.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___blue_sapphire/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___blue_sapphire.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___blue_sapphire.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___blue_sapphire.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___blue_steel/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___blue_steel.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___blue_steel.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___blue_steel.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___brown_liquorice/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___brown_liquorice.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___brown_liquorice.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___brown_liquorice.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___brown_medium/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___brown_medium.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___brown_medium.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___brown_medium.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___brown_ombre/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___brown_ombre.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___brown_ombre.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___brown_ombre.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___cold_white/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___cold_white.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___cold_white.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___cold_white.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___cyberpunk_yellow/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___cyberpunk_yellow.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___cyberpunk_yellow.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___cyberpunk_yellow.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___ginger_copper/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___ginger_copper.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___ginger_copper.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___ginger_copper.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___ginger_strawberry/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___ginger_strawberry.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___ginger_strawberry.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___ginger_strawberry.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___goblin_green/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___goblin_green.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___goblin_green.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___goblin_green.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___gray_gunmetal/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___gray_gunmetal.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___gray_gunmetal.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___gray_gunmetal.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___green_toxic/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___green_toxic.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___green_toxic.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___green_toxic.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___liliac/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___liliac.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___liliac.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___liliac.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___mermaid_aquamarine/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___mermaid_aquamarine.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___mermaid_aquamarine.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___mermaid_aquamarine.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___pink_magenta/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___pink_magenta.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___pink_magenta.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___pink_magenta.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___pink_rose/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___pink_rose.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___pink_rose.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___pink_rose.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___purple_ombre/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___purple_ombre.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___purple_ombre.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___purple_ombre.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___red_apple/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___red_apple.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___red_apple.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___red_apple.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___red_merlot/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___red_merlot.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___red_merlot.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___red_merlot.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq___teal_ash/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___teal_ash.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___teal_ash.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq___teal_ash.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq__blue_sky/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__blue_sky.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__blue_sky.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__blue_sky.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq__citrus_yellow/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__citrus_yellow.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__citrus_yellow.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__citrus_yellow.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq__dark_purple/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__dark_purple.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__dark_purple.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__dark_purple.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq__green_orange/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__green_orange.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__green_orange.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__green_orange.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq__liliac_ombre/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__liliac_ombre.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__liliac_ombre.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__liliac_ombre.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq__phoenix_fire/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__phoenix_fire.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__phoenix_fire.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__phoenix_fire.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq__purple_blonde/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__purple_blonde.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__purple_blonde.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__purple_blonde.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_hq__silver_rose/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__silver_rose.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__silver_rose.mi.json",
+        "base/characters/common/character_customisation_items/eyelashes/hq/eyelashes_hq__silver_rose.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyelashes_wa_01/base/characters/common/eyes/eyelashes_wa_01.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/eyelashes_wa_01.mi.json",
+        "base/characters/common/eyes/eyelashes_wa_01.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/eyeshadow_base/base/characters/common/eyes/eyeshadow_base.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/eyeshadow_base.mi.json",
+        "base/characters/common/eyes/eyeshadow_base.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_01_ca_pale/base/characters/common/skin/character_mat_instance/female/body/female_01_ca_pale.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/body/female_01_ca_pale.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/body/female_01_ca_pale.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_01_ca_pale_00_warm_ivory/base/characters/common/skin/character_mat_instance/female/body/female_01_ca_pale_00_warm_ivory.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/body/female_01_ca_pale_00_warm_ivory.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/body/female_01_ca_pale_00_warm_ivory.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_02_ca_limestone/base/characters/common/skin/character_mat_instance/female/body/female_02_ca_limestone.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/body/female_02_ca_limestone.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/body/female_02_ca_limestone.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_02_ca_limestone_00_beige/base/characters/common/skin/character_mat_instance/female/body/female_02_ca_limestone_00_beige.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/body/female_02_ca_limestone_00_beige.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/body/female_02_ca_limestone_00_beige.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_03_ca_senna/base/characters/common/skin/character_mat_instance/female/body/female_03_ca_senna.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/body/female_03_ca_senna.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/body/female_03_ca_senna.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_03_ca_senna_00_amber/base/characters/common/skin/character_mat_instance/female/body/female_03_ca_senna_00_amber.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/body/female_03_ca_senna_00_amber.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/body/female_03_ca_senna_00_amber.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_03_ca_senna_01_honey/base/characters/common/skin/character_mat_instance/female/body/female_03_ca_senna_01_honey.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/body/female_03_ca_senna_01_honey.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/body/female_03_ca_senna_01_honey.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_03_ca_senna_02_band/base/characters/common/skin/character_mat_instance/female/body/female_03_ca_senna_02_band.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/body/female_03_ca_senna_02_band.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/body/female_03_ca_senna_02_band.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_04_ca_almond/base/characters/common/skin/character_mat_instance/female/body/female_04_ca_almond.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/body/female_04_ca_almond.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/body/female_04_ca_almond.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_04_ca_almond_00_umber/base/characters/common/skin/character_mat_instance/female/body/female_04_ca_almond_00_umber.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/body/female_04_ca_almond_00_umber.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/body/female_04_ca_almond_00_umber.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_05_bl_espresso/base/characters/common/skin/character_mat_instance/female/body/female_05_bl_espresso.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/body/female_05_bl_espresso.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/body/female_05_bl_espresso.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_06_bl_dark/base/characters/common/skin/character_mat_instance/female/body/female_06_bl_dark.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/body/female_06_bl_dark.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/body/female_06_bl_dark.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_arm_01_ca_pale/base/characters/common/skin/character_mat_instance/female/arms/female_arm_01_ca_pale.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_01_ca_pale.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_01_ca_pale.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_arm_01_ca_pale_00_warm_ivory/base/characters/common/skin/character_mat_instance/female/arms/female_arm_01_ca_pale_00_warm_ivory.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_01_ca_pale_00_warm_ivory.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_01_ca_pale_00_warm_ivory.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_arm_02_ca_limestone/base/characters/common/skin/character_mat_instance/female/arms/female_arm_02_ca_limestone.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_02_ca_limestone.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_02_ca_limestone.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_arm_02_ca_limestone_00_beige/base/characters/common/skin/character_mat_instance/female/arms/female_arm_02_ca_limestone_00_beige.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_02_ca_limestone_00_beige.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_02_ca_limestone_00_beige.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_arm_03_ca_senna/base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_arm_03_ca_senna_00_amber/base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_00_amber.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_00_amber.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_00_amber.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_arm_03_ca_senna_01_honey/base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_01_honey.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_01_honey.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_01_honey.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_arm_03_ca_senna_02_band/base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_02_band.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_02_band.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_03_ca_senna_02_band.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_arm_04_ca_almond/base/characters/common/skin/character_mat_instance/female/arms/female_arm_04_ca_almond.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_04_ca_almond.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_04_ca_almond.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_arm_04_ca_almond_00_umber/base/characters/common/skin/character_mat_instance/female/arms/female_arm_04_ca_almond_00_umber.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_04_ca_almond_00_umber.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_04_ca_almond_00_umber.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_arm_05_bl_espresso/base/characters/common/skin/character_mat_instance/female/arms/female_arm_05_bl_espresso.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_05_bl_espresso.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_05_bl_espresso.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_arm_06_bl_dark/base/characters/common/skin/character_mat_instance/female/arms/female_arm_06_bl_dark.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/arms/female_arm_06_bl_dark.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/arms/female_arm_06_bl_dark.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_head_01_ca_pale/base/characters/common/skin/character_mat_instance/female/head/female_head_01_ca_pale.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/head/female_head_01_ca_pale.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/head/female_head_01_ca_pale.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/female_head_02_ca_limestone/base/characters/common/skin/character_mat_instance/female/head/female_head_02_ca_limestone.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/character_mat_instance/female/head/female_head_02_ca_limestone.mi.json",
+        "base/characters/common/skin/character_mat_instance/female/head/female_head_02_ca_limestone.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/forearm_default/kiasu_burger/kurt_arms/materials/forearm_default.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/kiasu_burger/kurt_arms/materials/forearm_default.mlsetup.json",
+        "kiasu_burger/kurt_arms/materials/forearm_default.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/gold/kiasu_burger/inorganic_materials/materials/gold.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/kiasu_burger/inorganic_materials/materials/gold.mi.json",
+        "kiasu_burger/inorganic_materials/materials/gold.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/gold_shaitan/visages/ccxl_piercing_colours/materials/gold_shaitan.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/visages/ccxl_piercing_colours/materials/gold_shaitan.mlsetup.json",
+        "visages/ccxl_piercing_colours/materials/gold_shaitan.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/golden_hexagon_black_eye_multilayer/base/characters/common/eyes/golden_hexagon_black_eye_multilayer.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/golden_hexagon_black_eye_multilayer.mi.json",
+        "base/characters/common/eyes/golden_hexagon_black_eye_multilayer.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/golden_hexagon_eye_multilayer/base/characters/common/eyes/golden_hexagon_eye_multilayer.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/golden_hexagon_eye_multilayer.mi.json",
+        "base/characters/common/eyes/golden_hexagon_eye_multilayer.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/goldwhite/base/haute_outfit/textures/mlsetup/top/goldwhite.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/haute_outfit/textures/mlsetup/top/goldwhite.mlsetup.json",
+        "base/haute_outfit/textures/mlsetup/top/goldwhite.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/he_000_base_arasaka_logo/base/characters/common/eyes/textures/he_000_base_arasaka_logo.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/textures/he_000_base_arasaka_logo.mlsetup.json",
+        "base/characters/common/eyes/textures/he_000_base_arasaka_logo.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/he_000_base_arasaka_logo_black/base/characters/common/eyes/textures/he_000_base_arasaka_logo_black.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/textures/he_000_base_arasaka_logo_black.mlsetup.json",
+        "base/characters/common/eyes/textures/he_000_base_arasaka_logo_black.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/he_000_base_golden_hexagon/base/characters/common/eyes/textures/he_000_base_golden_hexagon.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/textures/he_000_base_golden_hexagon.mlsetup.json",
+        "base/characters/common/eyes/textures/he_000_base_golden_hexagon.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/he_000_base_golden_hexagon_black/base/characters/common/eyes/textures/he_000_base_golden_hexagon_black.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/textures/he_000_base_golden_hexagon_black.mlsetup.json",
+        "base/characters/common/eyes/textures/he_000_base_golden_hexagon_black.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/he_000_base_jinguji/base/characters/common/eyes/textures/he_000_base_jinguji.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/textures/he_000_base_jinguji.mlsetup.json",
+        "base/characters/common/eyes/textures/he_000_base_jinguji.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/he_000_base_jinguji_black/base/characters/common/eyes/textures/he_000_base_jinguji_black.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/textures/he_000_base_jinguji_black.mlsetup.json",
+        "base/characters/common/eyes/textures/he_000_base_jinguji_black.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/he_000_base_mox/base/characters/common/eyes/textures/he_000_base_mox.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/textures/he_000_base_mox.mlsetup.json",
+        "base/characters/common/eyes/textures/he_000_base_mox.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/he_000_base_mox_blue/base/characters/common/eyes/textures/he_000_base_mox_blue.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/textures/he_000_base_mox_blue.mlsetup.json",
+        "base/characters/common/eyes/textures/he_000_base_mox_blue.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/he_000_base_nicola/base/characters/common/eyes/textures/he_000_base_nicola.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/textures/he_000_base_nicola.mlsetup.json",
+        "base/characters/common/eyes/textures/he_000_base_nicola.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/he_000_base_nicola_pink/base/characters/common/eyes/textures/he_000_base_nicola_pink.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/textures/he_000_base_nicola_pink.mlsetup.json",
+        "base/characters/common/eyes/textures/he_000_base_nicola_pink.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/he_000_base_splash/base/characters/common/eyes/textures/he_000_base_splash.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/textures/he_000_base_splash.mlsetup.json",
+        "base/characters/common/eyes/textures/he_000_base_splash.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/he_000_base_splash_black/base/characters/common/eyes/textures/he_000_base_splash_black.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/textures/he_000_base_splash_black.mlsetup.json",
+        "base/characters/common/eyes/textures/he_000_base_splash_black.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/he_000_base_valentinos/base/characters/common/eyes/textures/he_000_base_valentinos.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/textures/he_000_base_valentinos.mlsetup.json",
+        "base/characters/common/eyes/textures/he_000_base_valentinos.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/he_000_base_valentinos_black/base/characters/common/eyes/textures/he_000_base_valentinos_black.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/textures/he_000_base_valentinos_black.mlsetup.json",
+        "base/characters/common/eyes/textures/he_000_base_valentinos_black.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/he_000_base_warning/base/characters/common/eyes/textures/he_000_base_warning.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/textures/he_000_base_warning.mlsetup.json",
+        "base/characters/common/eyes/textures/he_000_base_warning.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/he_000_base_warning_black/base/characters/common/eyes/textures/he_000_base_warning_black.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/textures/he_000_base_warning_black.mlsetup.json",
+        "base/characters/common/eyes/textures/he_000_base_warning_black.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/i1_000_base_02__cooper/base/characters/common/character_customisation_items/earrings/i1_000_base_02__cooper.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/earrings/i1_000_base_02__cooper.mi.json",
+        "base/characters/common/character_customisation_items/earrings/i1_000_base_02__cooper.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/i1_000_base_02__gold/base/characters/common/character_customisation_items/earrings/i1_000_base_02__gold.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/earrings/i1_000_base_02__gold.mi.json",
+        "base/characters/common/character_customisation_items/earrings/i1_000_base_02__gold.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/i1_000_base_02__plastic_black/base/characters/common/character_customisation_items/earrings/i1_000_base_02__plastic_black.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/earrings/i1_000_base_02__plastic_black.mi.json",
+        "base/characters/common/character_customisation_items/earrings/i1_000_base_02__plastic_black.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/i1_000_base_02__silver/base/characters/common/character_customisation_items/earrings/i1_000_base_02__silver.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/earrings/i1_000_base_02__silver.mi.json",
+        "base/characters/common/character_customisation_items/earrings/i1_000_base_02__silver.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/i1_000_pma_c__basehead_earring_01_cooper/base/characters/common/character_customisation_items/earrings/textures/i1_000_pma_c__basehead_earring_01_cooper.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/earrings/textures/i1_000_pma_c__basehead_earring_01_cooper.mlsetup.json",
+        "base/characters/common/character_customisation_items/earrings/textures/i1_000_pma_c__basehead_earring_01_cooper.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/i1_000_pma_c__basehead_earring_01_gold/base/characters/common/character_customisation_items/earrings/textures/i1_000_pma_c__basehead_earring_01_gold.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/earrings/textures/i1_000_pma_c__basehead_earring_01_gold.mlsetup.json",
+        "base/characters/common/character_customisation_items/earrings/textures/i1_000_pma_c__basehead_earring_01_gold.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/i1_000_pma_c__basehead_earring_01_plastic_black/base/characters/common/character_customisation_items/earrings/textures/i1_000_pma_c__basehead_earring_01_plastic_black.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/earrings/textures/i1_000_pma_c__basehead_earring_01_plastic_black.mlsetup.json",
+        "base/characters/common/character_customisation_items/earrings/textures/i1_000_pma_c__basehead_earring_01_plastic_black.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/i1_000_pma_c__basehead_earring_01_silver/base/characters/common/character_customisation_items/earrings/textures/i1_000_pma_c__basehead_earring_01_silver.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/earrings/textures/i1_000_pma_c__basehead_earring_01_silver.mlsetup.json",
+        "base/characters/common/character_customisation_items/earrings/textures/i1_000_pma_c__basehead_earring_01_silver.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/jinguji_black_eye_multilayer/base/characters/common/eyes/jinguji_black_eye_multilayer.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/jinguji_black_eye_multilayer.mi.json",
+        "base/characters/common/eyes/jinguji_black_eye_multilayer.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/jinguji_eye_multilayer/base/characters/common/eyes/jinguji_eye_multilayer.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/jinguji_eye_multilayer.mi.json",
+        "base/characters/common/eyes/jinguji_eye_multilayer.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/lips__06_white_02/base/characters/common/character_customisation_items/makeup/lips/white/lips__06_white_02.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/makeup/lips/white/lips__06_white_02.mi.json",
+        "base/characters/common/character_customisation_items/makeup/lips/white/lips__06_white_02.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/lips_color__08_white_02/base/characters/common/character_customisation_items/makeup/lips/lips_color__08_white_02.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/character_customisation_items/makeup/lips/lips_color__08_white_02.mi.json",
+        "base/characters/common/character_customisation_items/makeup/lips/lips_color__08_white_02.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/lizzy_suit_black/base/hyst/colors/lizzy_suit_black.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/hyst/colors/lizzy_suit_black.mlsetup.json",
+        "base/hyst/colors/lizzy_suit_black.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/lizzy_suit_white/base/hyst/colors/lizzy_suit_white.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/hyst/colors/lizzy_suit_white.mlsetup.json",
+        "base/hyst/colors/lizzy_suit_white.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/ml_a0_005_ma__strongarms_silver/base/characters/cyberware/player/a0_005__strongarms/entities/meshes/textures/ml_a0_005_ma__strongarms_silver.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/cyberware/player/a0_005__strongarms/entities/meshes/textures/ml_a0_005_ma__strongarms_silver.mlsetup.json",
+        "base/characters/cyberware/player/a0_005__strongarms/entities/meshes/textures/ml_a0_005_ma__strongarms_silver.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/ml_a0_005_ma__strongarms_white/base/characters/cyberware/player/a0_005__strongarms/entities/meshes/textures/ml_a0_005_ma__strongarms_white.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/cyberware/player/a0_005__strongarms/entities/meshes/textures/ml_a0_005_ma__strongarms_white.mlsetup.json",
+        "base/characters/cyberware/player/a0_005__strongarms/entities/meshes/textures/ml_a0_005_ma__strongarms_white.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/mox_blue_eye_multilayer/base/characters/common/eyes/mox_blue_eye_multilayer.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/mox_blue_eye_multilayer.mi.json",
+        "base/characters/common/eyes/mox_blue_eye_multilayer.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/mox_eye_multilayer/base/characters/common/eyes/mox_eye_multilayer.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/mox_eye_multilayer.mi.json",
+        "base/characters/common/eyes/mox_eye_multilayer.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/multilayer_default/engine/materials/defaults/multilayer_default.mlmask",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/engine/materials/defaults/multilayer_default.mlmask.json",
+        "engine/materials/defaults/multilayer_default.mlmask.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/nd_bracelets_collection_gold/base/nd_base/textures/nd_bracelets_collection_gold.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/nd_base/textures/nd_bracelets_collection_gold.mlsetup.json",
+        "base/nd_base/textures/nd_bracelets_collection_gold.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/nd_bracelets_collection_leather_black/base/nd_base/textures/nd_bracelets_collection_leather_black.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/nd_base/textures/nd_bracelets_collection_leather_black.mlsetup.json",
+        "base/nd_base/textures/nd_bracelets_collection_leather_black.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/nd_bracelets_collection_leather_white/base/nd_base/textures/nd_bracelets_collection_leather_white.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/nd_base/textures/nd_bracelets_collection_leather_white.mlsetup.json",
+        "base/nd_base/textures/nd_bracelets_collection_leather_white.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/nd_bracelets_collection_silver/base/nd_base/textures/nd_bracelets_collection_silver.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/nd_base/textures/nd_bracelets_collection_silver.mlsetup.json",
+        "base/nd_base/textures/nd_bracelets_collection_silver.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/nicola_balck_eye_multilayer/base/characters/common/eyes/nicola_balck_eye_multilayer.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/nicola_balck_eye_multilayer.mi.json",
+        "base/characters/common/eyes/nicola_balck_eye_multilayer.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/nicola_eye_multilayer/base/characters/common/eyes/nicola_eye_multilayer.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/nicola_eye_multilayer.mi.json",
+        "base/characters/common/eyes/nicola_eye_multilayer.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/sassyhair_wa_cap/ex1ks_sassy_hair_ccxl/materials/sassyhair_wa_cap.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/ex1ks_sassy_hair_ccxl/materials/sassyhair_wa_cap.mi.json",
+        "ex1ks_sassy_hair_ccxl/materials/sassyhair_wa_cap.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/sassyhair_wa_long/ex1ks_sassy_hair_ccxl/materials/sassyhair_wa_long.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/ex1ks_sassy_hair_ccxl/materials/sassyhair_wa_long.mi.json",
+        "ex1ks_sassy_hair_ccxl/materials/sassyhair_wa_long.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/silver/kiasu_burger/inorganic_materials/materials/silver.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/kiasu_burger/inorganic_materials/materials/silver.mi.json",
+        "kiasu_burger/inorganic_materials/materials/silver.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/skin_wa_c__fpp_arms/base/characters/common/skin/old_mat_instances/skin_wa_c__fpp_arms.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/skin/old_mat_instances/skin_wa_c__fpp_arms.mi.json",
+        "base/characters/common/skin/old_mat_instances/skin_wa_c__fpp_arms.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/splash_black_eye_multilayer/base/characters/common/eyes/splash_black_eye_multilayer.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/splash_black_eye_multilayer.mi.json",
+        "base/characters/common/eyes/splash_black_eye_multilayer.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/splash_eye_multilayer/base/characters/common/eyes/splash_eye_multilayer.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/splash_eye_multilayer.mi.json",
+        "base/characters/common/eyes/splash_eye_multilayer.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/t0_000_gold/base/characters/common/base_bodies/man_average/textures/t0_000_gold.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/base_bodies/man_average/textures/t0_000_gold.mlsetup.json",
+        "base/characters/common/base_bodies/man_average/textures/t0_000_gold.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/t0_005__arasaka_cloaking/base/characters/garment/citizen_casual/torso/t0_005_body__t_bug/textures/t0_005__arasaka_cloaking.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/garment/citizen_casual/torso/t0_005_body__t_bug/textures/t0_005__arasaka_cloaking.mlsetup.json",
+        "base/characters/garment/citizen_casual/torso/t0_005_body__t_bug/textures/t0_005__arasaka_cloaking.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/teeth_base/base/characters/common/teeth/teeth_base.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/teeth/teeth_base.mi.json",
+        "base/characters/common/teeth/teeth_base.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/valentinos_black_eye_multilayer/base/characters/common/eyes/valentinos_black_eye_multilayer.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/valentinos_black_eye_multilayer.mi.json",
+        "base/characters/common/eyes/valentinos_black_eye_multilayer.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/valentinos_eye_multilayer/base/characters/common/eyes/valentinos_eye_multilayer.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/valentinos_eye_multilayer.mi.json",
+        "base/characters/common/eyes/valentinos_eye_multilayer.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/warning_sign_black_eye_multilayer/base/characters/common/eyes/warning_sign_black_eye_multilayer.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/warning_sign_black_eye_multilayer.mi.json",
+        "base/characters/common/eyes/warning_sign_black_eye_multilayer.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/warning_sign_eye_multilayer/base/characters/common/eyes/warning_sign_eye_multilayer.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/warning_sign_eye_multilayer.mi.json",
+        "base/characters/common/eyes/warning_sign_eye_multilayer.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/white/kiasu_burger/inorganic_materials/materials/white.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/kiasu_burger/inorganic_materials/materials/white.mi.json",
+        "kiasu_burger/inorganic_materials/materials/white.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/x_black_eye/base/characters/common/eyes/textures/x_black_eye.mlsetup",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/textures/x_black_eye.mlsetup.json",
+        "base/characters/common/eyes/textures/x_black_eye.mlsetup.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "c:/users/vomat/downloads/v-exporter/v-exporter-main/work/_miheal/x_black_eye_multilayer/base/characters/common/eyes/x_black_eye_multilayer.mi",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/eyes/x_black_eye_multilayer.mi.json",
+        "base/characters/common/eyes/x_black_eye_multilayer.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "engine//materials//defaults//multilayer_default.mlmask",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/player_base_bodies/player_female_average/arms_hq/a0_000_pwa_base_hq__l.Material.orig.json",
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/common/player_base_bodies/player_female_average/t0_000_pwa_base__full.Material.orig.json",
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/cyberware/player/a0_001__personal_link/a0_001__personal_link_tpp.Material.orig.json",
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/head/player_base_heads/player_female_average/h0_000_pwa_c__basehead/he_000_pwa_c__basehead.Material.json",
+        "base/acm_npv/mikazaki_9256d3b8/base/characters/head/player_base_heads/player_female_average/h0_000_pwa_c__basehead/he_000_pwa_c__basehead.Material.orig.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "sedth/eyes/textures/shared/eye_mask.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_01.mi.json",
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_02.mi.json",
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_03.mi.json",
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_04.mi.json",
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_05.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    },
+    {
+      "reference": "sedth/eyes/textures/shared/normal_bubble.xbm",
+      "referenced_by": [
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_01.mi.json",
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_02.mi.json",
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_03.mi.json",
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_04.mi.json",
+        "base/acm_npv/mikazaki_9256d3b8/base/eyes/textures/eye_05.mi.json"
+      ],
+      "status": "ambiguous-basename:2"
+    }
+  ],
+  "duplicate_material_sidecars": [],
+  "suspicious_texture_files": [],
+  "json_parse_errors": []
+}
